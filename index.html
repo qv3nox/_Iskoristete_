@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+  <meta charset="UTF-8">
+  <title>Novogodishni Podochoci</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #fff);
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+    h1 { color: #d63384; }
+    .buttons { display: flex; flex-direction: column; gap: 8px; }
+    .gift-button {
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      background: #ff69b4;
+      color: white;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .gift-button:hover { background: #e055a1; }
+    .gift-text {
+      font-size: 15px;
+      line-height: 1.6;
+      background: #fff0f6;
+      border-radius: 12px;
+      padding: 14px;
+      margin-top: 20px;
+      white-space: pre-line;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <h1>✨ Dobredojdovte! Podgotviv specijalni novogodishni ponudi za vas! 🎁 Izberete ja vašata dhurata, napravete screenshot i iskoristete ja! Otvorite ja vašata iznenada sega! 🎉✨</h1>
+
+  <div class="buttons">
+    <button class="gift-button" onclick="openGift(1)">Dhurata 1</button>
+    <button class="gift-button" onclick="openGift(2)">Dhurata 2</button>
+    <button class="gift-button" onclick="openGift(3)">Dhurata 3</button>
+    <button class="gift-button" onclick="openGift(4)">Dhurata 4</button>
+    <button class="gift-button" onclick="openGift(5)">Dhurata 5</button>
+  </div>
+
+  <div id="gift-text" class="gift-text"></div>
+</div>
+
+<script>
+const gifts = {
+  1: "🎁 Ako go napravite prviot depozit, vi poklonuvam +50% bonus od vašata suma! 💖 Odlichen nachin da go zgolemite startniot kapital i da dobiете visok rezultat! 🚀",
+
+  2: "🎉 Ako napravite povtoren depozit vo rok od eden mesec po prviot, vi dodav +25% bonus na novata suma! 💸 Super pogodnost za aktivni investitori! ✨",
+
+  3: "✨ Investirate so mene, a vo praznichni periodi možete da dobiете dodatni bonusi! 🎄 Ako me kontaktirate za vreme na praznici, vi dodav +40% na depozitot! 🎁 Fantastichna shansa za pogolema zarabotka! 💰",
+
+  4: "🤝 Pokanete prijatel koj ke napravi depozit, i po zavrshenata rabota dvajcata dobiете bonus od 100$! 💵 Odlichen nachin da zarabotuvate zajedno! 👯‍♂️",
+
+  5: "🔥 Ako depozitirate i završite 5 investicii so mene vo eden mesec, vi dodav dodaten procent kako nagrada za vašata aktivnost! 📈 Perfekten motiv za pogolema zarabotka! 🌟"
+};
+
+function openGift(num) {
+  document.getElementById("gift-text").innerText = gifts[num];
+}
+</script>
+
+</body>
+</html>
